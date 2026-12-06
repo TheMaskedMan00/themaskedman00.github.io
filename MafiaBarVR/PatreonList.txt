@@ -228,6 +228,7 @@ AmazinAngel fe34
 // Begin New Whitelist \/
 {|EOF|}
 ### TIER 1 ###
+FrenniFazclairė
 JACK“SNAKE“ALFORD
 Kíte
 nerfwingdings
